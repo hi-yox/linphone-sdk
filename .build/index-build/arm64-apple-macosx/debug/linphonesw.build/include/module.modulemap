@@ -1,0 +1,3 @@
+module linphonesw {
+    header "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/include/linphonesw-Swift.h"
+}

@@ -1,0 +1,487 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.linphonesw-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/sources",
+      "importPath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonesw/LinphoneSdkInfos.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonesw/LinphoneWrapper.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/Modules/linphonexcframeworks.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "linphonesw",
+      "moduleOutputPath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/Modules/linphonesw.swiftmodule",
+      "objects" : [
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneSdkInfos.swift.o",
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneWrapper.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j14",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/include/linphonesw-Swift.h",
+        "-swift-version",
+        "5",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "linphone_sdk_swift_ios"
+      ],
+      "outputFileMapPath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/Modules/linphonesw.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonesw/LinphoneSdkInfos.swift",
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonesw/LinphoneWrapper.swift"
+      ],
+      "tempsPath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.linphonexcframeworks-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/sources",
+      "importPath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonexcframeworks/Dummy.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "linphonexcframeworks",
+      "moduleOutputPath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/Modules/linphonexcframeworks.swiftmodule",
+      "objects" : [
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/Dummy.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j14",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/include/linphonexcframeworks-Swift.h",
+        "-swift-version",
+        "5",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "linphone_sdk_swift_ios"
+      ],
+      "outputFileMapPath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/Modules/linphonexcframeworks.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonexcframeworks/Dummy.swift"
+      ],
+      "tempsPath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "linphonesw" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "linphonesw",
+      "-package-name",
+      "linphone_sdk_swift_ios",
+      "-c",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonesw/LinphoneSdkInfos.swift",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonesw/LinphoneWrapper.swift",
+      "-I",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j14",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/include/linphonesw-Swift.h",
+      "-swift-version",
+      "5",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "linphone_sdk_swift_ios",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "linphonexcframeworks" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "linphonexcframeworks",
+      "-package-name",
+      "linphone_sdk_swift_ios",
+      "-c",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonexcframeworks/Dummy.swift",
+      "-I",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j14",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/include/linphonexcframeworks-Swift.h",
+      "-swift-version",
+      "5",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "linphone_sdk_swift_ios",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "linphonesw" : [
+      "linphonexcframeworks",
+      "ortp",
+      "msopenh264",
+      "mscodec2",
+      "msamr",
+      "mediastreamer2",
+      "mbedx509",
+      "mbedtls",
+      "mbedcrypto",
+      "linphonetester",
+      "linphone",
+      "lime",
+      "belr",
+      "belle_sip",
+      "belcard",
+      "bctoolbox",
+      "bctoolbox_tester",
+      "bctoolbox_ios"
+    ],
+    "linphonexcframeworks" : [
+      "ortp",
+      "msopenh264",
+      "mscodec2",
+      "msamr",
+      "mediastreamer2",
+      "mbedx509",
+      "mbedtls",
+      "mbedcrypto",
+      "linphonetester",
+      "linphone",
+      "lime",
+      "belr",
+      "belle_sip",
+      "belcard",
+      "bctoolbox",
+      "bctoolbox_tester",
+      "bctoolbox_ios"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonesw/LinphoneSdkInfos.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonesw/LinphoneWrapper.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/sources"
+    },
+    "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonexcframeworks/Dummy.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/sources"
+    },
+    "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

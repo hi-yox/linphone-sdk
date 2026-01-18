@@ -1,0 +1,336 @@
+{
+  "object" : {
+    "artifacts" : [
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/mbedx509/mbedx509.xcframework",
+        "source" : {
+          "checksum" : "0d9b0ca5b50df76a3280cdadabb6859050a3d14dcf6ac6ea413d2a30cad88d80",
+          "type" : "local"
+        },
+        "targetName" : "mbedx509"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/msamr/msamr.xcframework",
+        "source" : {
+          "checksum" : "61021ec55577e6eaa1e1432b6a85a81e9249504026ba1cc8244d0f03bfaf32ed",
+          "type" : "local"
+        },
+        "targetName" : "msamr"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/ortp/ortp.xcframework",
+        "source" : {
+          "checksum" : "f0362c1339a9d787beabd23fbd3eefac365bb5022b16ce94e543bd27c5e99273",
+          "type" : "local"
+        },
+        "targetName" : "ortp"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/linphone/linphone.xcframework",
+        "source" : {
+          "checksum" : "9f721fd49550f2b83f5662c2e4b2954436e277313eb1fa2802cbb0c6027919dd",
+          "type" : "local"
+        },
+        "targetName" : "linphone"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/lime/lime.xcframework",
+        "source" : {
+          "checksum" : "4829f7ba1ddeffc66e089e49962d3d6b93ff4342f6b6616372b2d800febb2309",
+          "type" : "local"
+        },
+        "targetName" : "lime"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/belcard/belcard.xcframework",
+        "source" : {
+          "checksum" : "e7f2728e1aeedfee94afb4e8532a1e0acba0be101b3c303408701463a9febe73",
+          "type" : "local"
+        },
+        "targetName" : "belcard"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/mediastreamer2/mediastreamer2.xcframework",
+        "source" : {
+          "checksum" : "41a76b1cea4c3ed97856fd90eefc197d7957a3d8457a0ca3111c6ee086b7975c",
+          "type" : "local"
+        },
+        "targetName" : "mediastreamer2"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/belr/belr.xcframework",
+        "source" : {
+          "checksum" : "4433acabdf9ae1a708dc5caacfb1d9b4dd4e900d3be7940ba79a4d7e9197d6df",
+          "type" : "local"
+        },
+        "targetName" : "belr"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/bctoolbox/bctoolbox.xcframework",
+        "source" : {
+          "checksum" : "5883500238f889e70fcc094f33d12ec430ad7c944fe074212da7e9c458f9df83",
+          "type" : "local"
+        },
+        "targetName" : "bctoolbox"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/bctoolbox-tester/bctoolbox-tester.xcframework",
+        "source" : {
+          "checksum" : "77d468208a8c6d284bcc0359779a6a1e7a741022cb48eb99ea47b82831236633",
+          "type" : "local"
+        },
+        "targetName" : "bctoolbox-tester"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/mbedtls/mbedtls.xcframework",
+        "source" : {
+          "checksum" : "3b39c41cfd0ca801f684967c0d8e9e73bed3e13960b6f1dbcf98882b8aed842a",
+          "type" : "local"
+        },
+        "targetName" : "mbedtls"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/msopenh264/msopenh264.xcframework",
+        "source" : {
+          "checksum" : "ba1497b4ec058cd9f358b0627c03483b0fa2baa065fdbb5f5a32bb8ea9d746dc",
+          "type" : "local"
+        },
+        "targetName" : "msopenh264"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/belle-sip/belle-sip.xcframework",
+        "source" : {
+          "checksum" : "c1cd6102a9a7a03a21ea5ae863b1f596683e208813f068177c13864d167087d2",
+          "type" : "local"
+        },
+        "targetName" : "belle-sip"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/linphonetester/linphonetester.xcframework",
+        "source" : {
+          "checksum" : "62e6f2a07f551de9bfcaaee885e515e876abf8a1bfed6547057875dd9fc0b199",
+          "type" : "local"
+        },
+        "targetName" : "linphonetester"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/mscodec2/mscodec2.xcframework",
+        "source" : {
+          "checksum" : "2ba71682395fee7361e37767155348799217f3d411ed5f11b6960fc2920a2061",
+          "type" : "local"
+        },
+        "targetName" : "mscodec2"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/bctoolbox-ios/bctoolbox-ios.xcframework",
+        "source" : {
+          "checksum" : "b7915a54867e8def75f5fb5f74cf0d031b26fce598ceae54334dec0268fe4e65",
+          "type" : "local"
+        },
+        "targetName" : "bctoolbox-ios"
+      },
+      {
+        "kind" : {
+          "xcframework" : {
+
+          }
+        },
+        "packageRef" : {
+          "identity" : "linphone-sdk-swift-ios",
+          "kind" : "root",
+          "location" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios",
+          "name" : "linphone-sdk-swift-ios"
+        },
+        "path" : "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/artifacts/linphone-sdk-swift-ios/mbedcrypto/mbedcrypto.xcframework",
+        "source" : {
+          "checksum" : "e1dd21bf3d9afc3c919ccb0024d232b5813f96578ba479ac963fb13d226ba276",
+          "type" : "local"
+        },
+        "targetName" : "mbedcrypto"
+      }
+    ],
+    "dependencies" : [
+
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

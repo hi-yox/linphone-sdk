@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/master.swiftdeps"
+  },
+  "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonexcframeworks/Dummy.swift": {
+    "dependencies": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/Dummy.d",
+    "object": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/Dummy.swift.o",
+    "swiftmodule": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/Dummy~partial.swiftmodule",
+    "swift-dependencies": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/Dummy.swiftdeps",
+    "diagnostics": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonexcframeworks.build/Dummy.dia"
+  }
+}

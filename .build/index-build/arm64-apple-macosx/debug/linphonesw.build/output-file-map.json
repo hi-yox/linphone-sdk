@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/master.swiftdeps"
+  },
+  "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonesw/LinphoneSdkInfos.swift": {
+    "dependencies": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneSdkInfos.d",
+    "object": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneSdkInfos.swift.o",
+    "swiftmodule": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneSdkInfos~partial.swiftmodule",
+    "swift-dependencies": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneSdkInfos.swiftdeps",
+    "diagnostics": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneSdkInfos.dia"
+  },
+  "/Users/x/Documents/maodou/linphone-sdk-swift-ios/Sources/linphonesw/LinphoneWrapper.swift": {
+    "dependencies": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneWrapper.d",
+    "object": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneWrapper.swift.o",
+    "swiftmodule": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneWrapper~partial.swiftmodule",
+    "swift-dependencies": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneWrapper.swiftdeps",
+    "diagnostics": "/Users/x/Documents/maodou/linphone-sdk-swift-ios/.build/index-build/arm64-apple-macosx/debug/linphonesw.build/LinphoneWrapper.dia"
+  }
+}
